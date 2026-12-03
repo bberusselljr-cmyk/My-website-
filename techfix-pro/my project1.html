@@ -1,0 +1,571 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechFix Pro | Electronic Repair Services</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #263244;
+    line-height: 1.6;
+    background: #fff;
+}
+
+header {
+    background: #0b1930;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #35a7ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #35a7ff;
+}
+
+.hero {
+    min-height: 520px;
+    background: linear-gradient(90deg, rgba(5,18,39,.94), rgba(5,18,39,.45)),
+    url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1600') center/cover;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #168cff;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-right: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.btn:hover {
+    background: #006acb;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid white;
+}
+
+section {
+    padding: 75px 9%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    color: #0b1930;
+}
+
+.section-title p {
+    color: #777;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px #00000012;
+    text-align: center;
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+.service-card .icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    margin-bottom: 12px;
+    color: #0b1930;
+}
+
+.about {
+    background: #f3f7fc;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.about img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.about h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about ul {
+    margin: 20px;
+}
+
+.about li {
+    margin-bottom: 10px;
+}
+
+.news {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.news-card {
+    box-shadow: 0 4px 20px #00000012;
+    border-radius: 10px;
+    overflow: hidden;
+    background: white;
+}
+
+.news-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.news-card div {
+    padding: 22px;
+}
+
+.news-card h3 {
+    margin: 10px 0;
+}
+
+.news-card a {
+    color: #168cff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.newsletter {
+    background: #0b1930;
+    color: white;
+    text-align: center;
+}
+
+.newsletter h2 {
+    font-size: 30px;
+}
+
+.newsletter input {
+    padding: 14px;
+    width: 280px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.testimonials {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.review {
+    padding: 25px;
+    background: #f3f7fc;
+    border-radius: 10px;
+}
+
+.review h4 {
+    margin-top: 15px;
+    color: #168cff;
+}
+
+.brands {
+    background: #f3f7fc;
+    text-align: center;
+}
+
+.brands h2 {
+    margin-bottom: 25px;
+}
+
+.brand-list {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    font-size: 20px;
+    font-weight: bold;
+    color: #63748a;
+}
+
+.contact {
+    text-align: center;
+}
+
+footer {
+    background: #071326;
+    color: white;
+    padding: 50px 9% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+footer h3 {
+    color: #35a7ff;
+    margin-bottom: 15px;
+}
+
+footer a {
+    color: #ccc;
+    text-decoration: none;
+    display: block;
+    margin: 7px 0;
+}
+
+.copyright {
+    border-top: 1px solid #ffffff25;
+    text-align: center;
+    padding-top: 20px;
+    color: #aaa;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .services, .news, .testimonials,
+    .about, .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .newsletter input {
+        width: 100%;
+        max-width: 320px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">⚙ TechFix Pro</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#news">News</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Expert Electronic Repair Services</h1>
+        <p>
+        We fix phones, laptops and tablets with precision
+        and care. Quality repairs, affordable prices and
+        excellent customer service.
+        </p>
+
+        <a href="#services" class="btn">View Our Services</a>
+        <a href="#contact" class="btn btn-outline">Get a Quote</a>
+    </div>
+</section>
+
+<section id="services">
+    <div class="section-title">
+        <h2>Our Services</h2>
+        <p>Professional repair solutions for all your devices.</p>
+    </div>
+
+    <div class="services">
+
+        <div class="service-card">
+            <div class="icon">📱</div>
+            <h3>Phone Repair</h3>
+            <p>Screen replacement, battery repairs, charging
+            problems and water damage recovery.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">💻</div>
+            <h3>Laptop Repair</h3>
+            <p>Keyboard replacement, screen repair, virus
+            removal and software installation.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">📲</div>
+            <h3>Tablet & iPad</h3>
+            <p>Cracked screen repairs, battery replacement,
+            software troubleshooting and data recovery.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+
+    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=900"
+    alt="Technician working on electronics">
+
+    <div>
+        <h2>Why Choose TechFix Pro?</h2>
+
+        <p>
+        We provide reliable electronic repair services
+        with experienced technicians and quality parts.
+        Our mission is to keep your devices working perfectly.
+        </p>
+
+        <ul>
+            <li>✔ Certified and experienced technicians</li>
+            <li>✔ Genuine and high-quality parts</li>
+            <li>✔ 90-day repair warranty</li>
+            <li>✔ Affordable and transparent pricing</li>
+            <li>✔ Fast and reliable service</li>
+        </ul>
+
+        <a href="#contact" class="btn">Learn More</a>
+    </div>
+
+</section>
+
+<section id="news">
+    <div class="section-title">
+        <h2>Latest News</h2>
+        <p>Tips and updates from our team.</p>
+    </div>
+
+    <div class="news">
+
+        <div class="news-card">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800">
+            <div>
+                <small>Repair Tips</small>
+                <h3>5 Signs Your Phone Battery Needs Replacement</h3>
+                <p>Learn the warning signs before your battery
+                causes bigger problems.</p>
+                <a href="#contact">Read More →</a>
+            </div>
+        </div>
+
+        <div class="news-card">
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800">
+            <div>
+                <small>Technology</small>
+                <h3>How to Take Care of Your Laptop</h3>
+                <p>Simple ways to protect your laptop and
+                improve its performance.</p>
+                <a href="#contact">Read More →</a>
+            </div>
+        </div>
+
+        <div class="news-card">
+            <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=800">
+            <div>
+                <small>Company</small>
+                <h3>Meet Our Professional Repair Team</h3>
+                <p>Discover the people behind our excellent
+                electronic repair services.</p>
+                <a href="#contact">Read More →</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="newsletter">
+    <h2>Subscribe to Our Newsletter</h2>
+    <p>Get repair tips and exclusive offers delivered to your inbox.</p>
+
+    <form onsubmit="subscribe(event)">
+        <input type="email" id="email" placeholder="Enter your email" required>
+        <button class="btn" type="submit">Subscribe</button>
+    </form>
+    <p id="message"></p>
+</section>
+
+<section>
+    <div class="section-title">
+        <h2>What Our Customers Say</h2>
+        <p>Our customers are our biggest motivation.</p>
+    </div>
+
+    <div class="testimonials">
+
+        <div class="review">
+            <p>"Fixed my iPhone screen quickly! Excellent
+            customer service and affordable prices."</p>
+            <h4>— Sarah M.</h4>
+        </div>
+
+        <div class="review">
+            <p>"My laptop had problems and they fixed it.
+            Very professional and reliable service."</p>
+            <h4>— James R.</h4>
+        </div>
+
+        <div class="review">
+            <p>"Fast service and excellent communication.
+            I highly recommend TechFix Pro."</p>
+            <h4>— Emily C.</h4>
+        </div>
+
+    </div>
+</section>
+
+<section class="brands">
+    <h2>Trusted Technology Brands</h2>
+    <div class="brand-list">
+        <span>APPLE</span>
+        <span>Samsung</span>
+        <span>Microsoft</span>
+        <span>DELL</span>
+        <span>HP</span>
+        <span>Google</span>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="section-title">
+        <h2>Get In Touch</h2>
+        <p>Need help with your device? Contact our team today.</p>
+    </div>
+
+    <p>📍 Monrovia, Liberia</p>
+    <p>📞 +231 000 000 000</p>
+    <p>✉ info@techfixpro.com</p>
+    <br>
+    <a href="mailto:info@techfixpro.com" class="btn">Contact Us</a>
+</section>
+
+<footer>
+    <div class="footer-content">
+
+        <div>
+            <h3>⚙ TechFix Pro</h3>
+            <p>Your trusted partner for electronic repairs.
+            Quality parts, expert hands.</p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div>
+            <h3>Contact</h3>
+            <p>Monrovia, Liberia</p>
+            <p>+231 000 000 000</p>
+            <p>info@techfixpro.com</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 TechFix Pro. All rights reserved.
+    </div>
+</footer>
+
+<script>
+function subscribe(event) {
+    event.preventDefault();
+
+    const email = document.getElementById("email").value;
+
+    document.getElementById("message").textContent =
+        "Thank you! Your email is ready for subscription: " + email;
+
+    event.target.reset();
+}
+</script>
+
+</body>
+</html>
